@@ -34,6 +34,17 @@ p{text-wrap:pretty}
 .mas{transition:transform .35s}details[open] .mas{transform:rotate(45deg)}
 .flecha{transition:background .3s,color .3s,transform .3s}.flecha:hover{background:#E4BE6A;transform:scale(1.06)}.flecha:hover svg{stroke:#081131}
 .foto{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.slide:hover .foto{transform:scale(1.03)}
+.menu-btn{display:none}
+@media (max-width:820px){.wrap{padding:0 22px!important}.sec{padding-top:72px!important;padding-bottom:72px!important}
+.nav-links{display:none!important}.menu-btn{display:flex}
+.nav-links.abierto{display:flex!important;flex-direction:column;align-items:stretch!important;width:100%;gap:0!important;padding:6px 0 10px}
+.nav-links.abierto a{padding:14px 0!important;margin:0!important;border-bottom:1px solid rgba(228,190,106,.15)}
+.nav-links.abierto a.btn{text-align:center;margin-top:16px!important;border:0}
+.hero-in{padding-top:32px!important;padding-bottom:64px!important;gap:8px!important}
+.hero-vis{min-height:0!important;order:-1}.hero-vis svg{width:330px!important;height:330px!important}.aguila{width:290px!important}
+.temas{font-size:27px!important;flex-direction:column}.temas li{padding-right:0!important}.temas svg{display:none}
+.tarjeta{padding:30px 22px!important;border-radius:20px!important}.tarjeta dl{grid-template-columns:1fr!important;gap:2px 0!important}.tarjeta dd{margin-bottom:12px!important;overflow-wrap:anywhere}
+.btn-full{align-self:stretch!important;text-align:center}.lema{font-size:19px!important}}
 @media (prefers-reduced-motion:reduce){.anillos,.pulso{animation:none}.btn,.btn::after,.ico,.foto{transition:none}}
 summary{list-style:none}summary::-webkit-details-marker{display:none}
 input::placeholder,textarea::placeholder{color:#7F8BB5}
@@ -54,7 +65,8 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 <span style="font-size:12.5px;color:#B9C3E3;letter-spacing:.03em">Estratégica Integrativa</span>
 </span>
 </a>
-<nav aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 44px;font-size:15.5px;font-weight:500">
+<button type="button" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" id="menuBtn" style="width:48px;height:48px;border-radius:50%;border:1px solid rgba(228,190,106,.5);background:transparent;align-items:center;justify-content:center;cursor:pointer;padding:0"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E4BE6A" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></button>
+<nav aria-label="Principal" class="nav-links" id="menu" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 44px;font-size:15.5px;font-weight:500">
 <a href="#enfoque" class="enlace" style="color:#EEF1FA;padding:10px 0">Enfoque</a>
 <a href="#sesiones" class="enlace" style="color:#EEF1FA;padding:10px 0">Sesiones</a>
 <a href="#proceso" class="enlace" style="color:#EEF1FA;padding:10px 0">Proceso</a>
@@ -66,7 +78,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </header>
 
 <section id="inicio" class="estrellas" style="background-color:#081131;position:relative;overflow:hidden">
-<div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding-top:72px;padding-bottom:96px;position:relative">
+<div class="wrap hero-in" style="display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding-top:72px;padding-bottom:96px;position:relative">
 <div style="flex:1 1 540px;min-width:0;display:flex;flex-direction:column;gap:28px;position:relative;z-index:1">
 <p class="entra" style="margin:0;display:flex;align-items:center;gap:14px;color:#E4BE6A;font-weight:600;font-size:15px"><span aria-hidden="true" style="width:40px;height:1px;background:#E4BE6A"></span>Hipnoterapia en Córdoba y online</p>
 <h1 class="entra" style="animation-delay:.12s;font-size:clamp(50px,6.4vw,88px);line-height:1.02;color:#FFFFFF">Transforma tu mente, libera tu vida</h1>
@@ -75,11 +87,11 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 <a href="#contacto" class="btn pulso" style="text-decoration:none;background:#E4BE6A;color:#081131;font-weight:700;padding:18px 34px;border-radius:999px">Reservar primera consulta</a>
 <a href="#proceso" class="enlace" style="font-weight:600;color:#EEF1FA;padding:6px 0">Descubre cómo trabajo</a>
 </div>
-<div class="entra" style="animation-delay:.6s;display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;padding-top:26px;border-top:1px solid rgba(228,190,106,.22);font-family:'DM Serif Display',serif;font-style:italic;font-size:22px;color:#F5DFA8">
+<div class="entra lema" style="animation-delay:.6s;display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;padding-top:26px;border-top:1px solid rgba(228,190,106,.22);font-family:'DM Serif Display',serif;font-style:italic;font-size:22px;color:#F5DFA8">
 <span>Bienestar</span><span aria-hidden="true" style="color:#5D6A9C">/</span><span>Equilibrio</span><span aria-hidden="true" style="color:#5D6A9C">/</span><span>Libertad</span>
 </div>
 </div>
-<div style="flex:1 1 440px;min-width:0;display:flex;justify-content:center;align-items:center;position:relative;min-height:520px">
+<div class="hero-vis" style="flex:1 1 440px;min-width:0;display:flex;justify-content:center;align-items:center;position:relative;min-height:520px">
 <svg class="anillos" aria-hidden="true" viewBox="0 0 600 600" style="position:absolute;width:600px;height:600px;max-width:120%;opacity:.7">
 <g fill="none" stroke="#E4BE6A"><circle cx="300" cy="300" r="296" stroke-width=".8" stroke-dasharray="1 9"></circle><circle cx="300" cy="300" r="262" stroke-width=".8" opacity=".5"></circle><circle cx="300" cy="300" r="226" stroke-width="1" stroke-dasharray="60 18" opacity=".6"></circle></g>
 </svg>
@@ -88,7 +100,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section id="enfoque" style="padding:120px 0;background:#0E1D52">
+<section class="sec" id="enfoque" style="padding:120px 0;background:#0E1D52">
 <div class="wrap" style="display:flex;flex-direction:column;gap:64px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 64px">
 <h2 style="font-size:clamp(38px,4vw,54px);line-height:1.08;max-width:13em">Tres herramientas que trabajan juntas</h2>
@@ -118,10 +130,10 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section class="estrellas" style="padding:112px 0;background-color:#081131">
+<section class="estrellas sec" style="padding:112px 0;background-color:#081131">
 <div class="wrap" style="display:flex;flex-direction:column;gap:44px">
 <h2 style="font-size:30px;font-style:italic;color:#E4BE6A">Personas que llegan a consulta por…</h2>
-<ul style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 0;font-family:'DM Serif Display',serif;font-size:clamp(30px,3.6vw,46px);line-height:1.35;color:#FFFFFF">
+<ul class="temas" style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 0;font-family:'DM Serif Display',serif;font-size:clamp(30px,3.6vw,46px);line-height:1.35;color:#FFFFFF">
 
 <li style="display:flex;align-items:center;gap:26px;padding-right:26px"><span>Ansiedad y estrés</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14"><path d="M7 0l1.8 5.2L14 7l-5.2 1.8L7 14l-1.8-5.2L0 7l5.2-1.8z" fill="#E4BE6A"></path></svg></li>
 
@@ -144,7 +156,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section id="sesiones" style="padding:120px 0;background:#0E1D52;overflow:hidden">
+<section class="sec" id="sesiones" style="padding:120px 0;background:#0E1D52;overflow:hidden">
 <div class="wrap" style="display:flex;flex-direction:column;gap:48px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 64px">
 <div style="display:flex;flex-direction:column;gap:16px;max-width:34em">
@@ -194,7 +206,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section id="proceso" style="padding:120px 0;background:#081131">
+<section class="sec" id="proceso" style="padding:120px 0;background:#081131">
 <div class="wrap" style="display:flex;flex-direction:column;gap:64px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 64px">
 <h2 style="font-size:clamp(38px,4vw,54px);line-height:1.08">Así es el camino</h2>
@@ -242,7 +254,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section id="sobre" style="padding:120px 0;background:#0E1D52">
+<section class="sec" id="sobre" style="padding:120px 0;background:#0E1D52">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px 96px;align-items:center">
 <div style="flex:0 1 420px;width:100%;max-width:420px;position:relative;display:flex;justify-content:center;align-items:center;aspect-ratio:1/1">
 <svg class="anillos" aria-hidden="true" viewBox="0 0 600 600" style="position:absolute;inset:0;width:100%;height:100%;opacity:.75"><g fill="none" stroke="#E4BE6A"><circle cx="300" cy="300" r="296" stroke-width="1" stroke-dasharray="1 9"></circle><circle cx="300" cy="300" r="268" stroke-width="1" stroke-dasharray="60 18" opacity=".6"></circle></g></svg>
@@ -259,7 +271,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section id="preguntas" style="padding:120px 0;background:#081131">
+<section class="sec" id="preguntas" style="padding:120px 0;background:#081131">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px 96px;align-items:flex-start">
 <h2 style="flex:1 1 300px;font-size:clamp(38px,4vw,54px);line-height:1.08">Preguntas frecuentes</h2>
 <div style="flex:2 1 560px;min-width:0;display:flex;flex-direction:column;border-bottom:1px solid rgba(228,190,106,.3)">
@@ -293,9 +305,9 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 </section>
 
-<section id="contacto" class="estrellas" style="padding:120px 0;background-color:#0E1D52">
+<section id="contacto" class="estrellas sec" style="padding:120px 0;background-color:#0E1D52">
 <div class="wrap">
-<div style="display:flex;flex-wrap:wrap;gap:56px 80px;padding:64px;border:1px solid rgba(228,190,106,.35);border-radius:28px;background:#0B1740">
+<div class="tarjeta" style="display:flex;flex-wrap:wrap;gap:40px 80px;padding:64px;border:1px solid rgba(228,190,106,.35);border-radius:28px;background:#0B1740">
 <div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:24px">
 <h2 style="font-size:clamp(42px,4.6vw,62px);line-height:1.02;color:#FFFFFF">Da el primer paso</h2>
 <p style="margin:0;color:#C8D0EA;max-width:26em">Cuéntame qué te gustaría trabajar. Te respondo para acordar una primera conversación, sin compromiso.</p>
@@ -309,7 +321,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14.5px;font-weight:500;color:#C8D0EA">Nombre<input type="text" autocomplete="name" placeholder="Tu nombre" style="font:inherit;font-size:16px;font-weight:400;padding:15px 18px;border-radius:12px;border:1px solid #2E4185;background:#081131;color:#FFFFFF"></label>
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14.5px;font-weight:500;color:#C8D0EA">Correo electrónico<input type="email" autocomplete="email" placeholder="tu@correo.com" style="font:inherit;font-size:16px;font-weight:400;padding:15px 18px;border-radius:12px;border:1px solid #2E4185;background:#081131;color:#FFFFFF"></label>
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14.5px;font-weight:500;color:#C8D0EA">¿Qué te gustaría trabajar?<textarea rows="4" placeholder="Cuéntamelo en pocas palabras" style="font:inherit;font-size:16px;font-weight:400;padding:15px 18px;border-radius:12px;border:1px solid #2E4185;background:#081131;color:#FFFFFF;resize:vertical"></textarea></label>
-<button type="button" class="btn" style="align-self:flex-start;margin-top:6px;font:inherit;font-weight:700;background:#E4BE6A;color:#081131;border:0;border-radius:999px;padding:18px 36px;cursor:pointer;font-size:16px">Enviar mensaje</button>
+<button type="button" class="btn btn-full" style="align-self:flex-start;margin-top:6px;font:inherit;font-weight:700;background:#E4BE6A;color:#081131;border:0;border-radius:999px;padding:18px 36px;cursor:pointer;font-size:16px">Enviar mensaje</button>
 </form>
 </div>
 </div>
@@ -326,6 +338,7 @@ input::placeholder,textarea::placeholder{color:#7F8BB5}
 </div>
 
 <script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('menu');b.onclick=function(){var o=m.classList.toggle('abierto');b.setAttribute('aria-expanded',o)};m.onclick=function(e){if(e.target.tagName==='A'){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}}})();
 (function(){var p=document.getElementById('pista'),ds=[].slice.call(document.querySelectorAll('.punto')),i=0,n=5,paused=false;
 function go(k){i=((k%n)+n)%n;p.style.transform='translateX(calc('+(-i)+' * (min(400px, 80vw) + 24px)))';ds.forEach(function(d,j){d.style.width=j===i?'36px':'10px';d.style.background=j===i?'#E4BE6A':'rgba(228,190,106,.35)';});}
 document.getElementById('prev').onclick=function(){go(i-1)};document.getElementById('next').onclick=function(){go(i+1)};
