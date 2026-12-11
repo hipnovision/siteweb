@@ -45,7 +45,7 @@ p{text-wrap:pretty}
 .hero-vis{min-height:0!important;order:-1}.hero-vis svg{width:250px!important;height:250px!important}.aguila{width:220px!important}
 
 .tarjeta{padding:30px 22px!important;border-radius:20px!important}.tarjeta dl{grid-template-columns:1fr!important;gap:2px 0!important}.tarjeta dd{margin-bottom:12px!important;overflow-wrap:anywhere}
-.btn-full{align-self:stretch!important;text-align:center}.marca{max-width:90vw;opacity:.06!important}.ses-grid,.met-grid,.esp-grid{grid-template-columns:1fr!important}.mente-vis img{max-width:340px!important}.lema{font-size:19px!important}}
+.btn-full{align-self:stretch!important;text-align:center}.marca{max-width:90vw;opacity:.06!important}.ses-grid,.met-grid,.esp-grid,.met-cab{grid-template-columns:1fr!important}.mente-vis img{max-width:340px!important}.lema{font-size:19px!important}}
 @media (prefers-reduced-motion:reduce){.anillos,.pulso{animation:none}.btn,.btn::after,.ico,.foto{transition:none}}
 section{scroll-margin-top:84px}.marca{opacity:.09;z-index:0}.sec>.wrap,#inicio>.wrap{position:relative;z-index:1}summary{list-style:none}summary::-webkit-details-marker{display:none}
 input::placeholder,textarea::placeholder{color:#7F8BB5}
@@ -78,13 +78,17 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 }
 @media (min-width:821px) and (max-height:720px){
 #sesiones .temas li{padding:10px 0!important;font-size:16px!important}
-#sesiones h2,#metodo h2{font-size:34px!important}
+section.sec:not(#contacto) h2{font-size:38px!important}
 #sesiones .wrap>div:first-child{gap:14px!important}
 #metodo .tab{padding:9px 16px!important}
 #metodo .met-grid>div:first-child{gap:12px!important}
 #metodo .panel p{font-size:16px!important}
 #metodo .panel{gap:12px!important}
 #metodo .panel h3{font-size:26px!important}
+#metodo .paneles{padding:22px 32px!important}
+#metodo .tab{min-height:56px!important}
+#metodo .panel li{font-size:15.5px!important;padding:2px 0 2px 12px!important}
+#metodo .wrap{gap:24px!important}
 .pista .slide{flex-basis:min(340px,calc((100svh - var(--cab,92px) - 200px) * .8))!important}
 }</style>
 </head>
@@ -145,7 +149,7 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 <img src="img/mente.png" alt="Rostro sereno con el cerebro y el sistema nervioso iluminados en dorado, bajo un águila con las alas abiertas" style="display:block;width:100%;max-width:520px;height:auto">
 </div>
 <div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:28px">
-<h2 style="font-size:clamp(34px,3.6vw,48px);line-height:1.1">Un espacio de acompañamiento individual</h2>
+<h2 style="font-size:clamp(32px,3vw,44px);line-height:1.1">Un espacio de acompañamiento individual</h2>
 <p style="margin:0;color:#C8D0EA;max-width:32em">En HipnoVision Estratégica Integrativa encontrarás un espacio para explorar tus patrones internos, comprender tus respuestas emocionales y trabajar en nuevas formas de relacionarte contigo mismo.</p>
 <blockquote style="margin:8px 0 0;padding:4px 0 4px 32px;border-left:1px solid #E4BE6A;font-family:'DM Serif Display',serif;font-style:italic;font-size:clamp(24px,2.4vw,32px);line-height:1.35;color:#F5DFA8">Tu historia puede explicar muchas de tus respuestas, pero no tiene por qué definir todas tus posibilidades futuras.</blockquote>
 </div>
@@ -155,9 +159,9 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 <section class="estrellas sec" id="sesiones" style="overflow:hidden;position:relative;padding:112px 0;background-color:#081131">
 <svg class="marca" aria-hidden="true" viewBox="0 0 600 600" fill="none" stroke="#E4BE6A" style="position:absolute;pointer-events:none;width:640px;left:-260px;bottom:-260px"><circle cx="300" cy="300" r="276" stroke-width="1.2"></circle><circle cx="300.0" cy="300.0" r="92" stroke-width="1"></circle><circle cx="392.0" cy="300.0" r="92" stroke-width="1"></circle><circle cx="346.0" cy="379.7" r="92" stroke-width="1"></circle><circle cx="254.0" cy="379.7" r="92" stroke-width="1"></circle><circle cx="208.0" cy="300.0" r="92" stroke-width="1"></circle><circle cx="254.0" cy="220.3" r="92" stroke-width="1"></circle><circle cx="346.0" cy="220.3" r="92" stroke-width="1"></circle><circle cx="484.0" cy="300.0" r="92" stroke-width="1"></circle><circle cx="438.0" cy="379.6" r="92" stroke-width="1"></circle><circle cx="392.0" cy="459.3" r="92" stroke-width="1"></circle><circle cx="300.0" cy="459.3" r="92" stroke-width="1"></circle><circle cx="208.0" cy="459.3" r="92" stroke-width="1"></circle><circle cx="162.0" cy="379.7" r="92" stroke-width="1"></circle><circle cx="116.0" cy="300.0" r="92" stroke-width="1"></circle><circle cx="162.0" cy="220.4" r="92" stroke-width="1"></circle><circle cx="208.0" cy="140.7" r="92" stroke-width="1"></circle><circle cx="300.0" cy="140.7" r="92" stroke-width="1"></circle><circle cx="392.0" cy="140.7" r="92" stroke-width="1"></circle><circle cx="438.0" cy="220.4" r="92" stroke-width="1"></circle></svg>
 
-<div class="wrap ses-grid" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px 88px;align-items:start">
+<div class="wrap ses-grid" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px 88px;align-items:center">
 <div style="display:flex;flex-direction:column;gap:22px">
-<h2 style="font-size:clamp(36px,3.8vw,50px);line-height:1.08">Sesiones individuales de hipnoterapia</h2>
+<h2 style="font-size:clamp(32px,3vw,44px);line-height:1.1">Sesiones individuales de hipnoterapia</h2>
 <p style="margin:0;color:#C8D0EA">Cada persona tiene una historia, unas experiencias y una manera particular de interpretar lo que vive.</p>
 <p style="margin:0;color:#C8D0EA">Por eso, las sesiones se plantean de forma individualizada, atendiendo a tus necesidades y objetivos.</p>
 <p style="margin:10px 0 0;padding:16px 20px;border:1px solid rgba(228,190,106,.3);border-radius:14px;color:#B9C3E3;font-size:15px;background:rgba(228,190,106,.05)">El trabajo se adapta a cada persona y no supone prometer resultados iguales para todos.</p>
@@ -191,79 +195,83 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 
 <section class="sec" id="metodo" style="overflow:hidden;position:relative;padding:120px 0;background:#0E1D52">
 <svg class="marca" aria-hidden="true" viewBox="0 0 600 600" fill="none" stroke="#E4BE6A" style="position:absolute;pointer-events:none;width:620px;right:-200px;top:-120px"><circle cx="300" cy="300" r="34" stroke-width="2"></circle><circle cx="300" cy="300" r="12" fill="#E4BE6A"></circle><path d="M334 300Q379 313 424 300" stroke-width="2.8"></path><path d="M424 300Q456 295 479 273" stroke-width="2.1"></path><path d="M479 273Q497 261 505 241" stroke-width="1.4"></path><path d="M505 241Q512 228 511 213" stroke-width="0.7"></path><path d="M505 241Q519 238 530 227" stroke-width="0.7"></path><path d="M479 273Q500 279 521 271" stroke-width="1.4"></path><path d="M521 271Q535 268 546 258" stroke-width="0.7"></path><path d="M521 271Q533 280 547 281" stroke-width="0.7"></path><path d="M424 300Q449 320 480 324" stroke-width="2.1"></path><path d="M480 324Q501 329 522 322" stroke-width="1.4"></path><path d="M522 322Q536 319 547 308" stroke-width="0.7"></path><path d="M522 322Q534 331 549 331" stroke-width="0.7"></path><path d="M480 324Q490 343 509 354" stroke-width="1.4"></path><path d="M509 354Q521 363 536 363" stroke-width="0.7"></path><path d="M509 354Q511 368 520 380" stroke-width="0.7"></path><path d="M317 329Q328 375 362 407" stroke-width="2.8"></path><path d="M362 407Q382 432 413 442" stroke-width="2.1"></path><path d="M413 442Q432 451 454 448" stroke-width="1.4"></path><path d="M454 448Q469 448 481 439" stroke-width="0.7"></path><path d="M454 448Q464 459 478 463" stroke-width="0.7"></path><path d="M413 442Q419 463 435 477" stroke-width="1.4"></path><path d="M435 477Q445 488 459 491" stroke-width="0.7"></path><path d="M435 477Q433 491 440 505" stroke-width="0.7"></path><path d="M362 407Q357 439 370 468" stroke-width="2.1"></path><path d="M370 468Q376 489 392 503" stroke-width="1.4"></path><path d="M392 503Q402 514 416 518" stroke-width="0.7"></path><path d="M392 503Q390 518 397 531" stroke-width="0.7"></path><path d="M370 468Q358 486 358 508" stroke-width="1.4"></path><path d="M358 508Q356 523 363 536" stroke-width="0.7"></path><path d="M358 508Q346 517 341 530" stroke-width="0.7"></path><path d="M283 329Q249 362 238 407" stroke-width="2.8"></path><path d="M238 407Q227 437 234 468" stroke-width="2.1"></path><path d="M234 468Q235 490 249 507" stroke-width="1.4"></path><path d="M249 507Q256 520 270 526" stroke-width="0.7"></path><path d="M249 507Q244 521 248 535" stroke-width="0.7"></path><path d="M234 468Q219 484 215 505" stroke-width="1.4"></path><path d="M215 505Q210 520 214 534" stroke-width="0.7"></path><path d="M215 505Q201 511 193 524" stroke-width="0.7"></path><path d="M238 407Q208 419 189 444" stroke-width="2.1"></path><path d="M189 444Q174 460 170 481" stroke-width="1.4"></path><path d="M170 481Q166 495 170 510" stroke-width="0.7"></path><path d="M170 481Q157 487 149 500" stroke-width="0.7"></path><path d="M189 444Q168 443 149 455" stroke-width="1.4"></path><path d="M149 455Q135 460 127 473" stroke-width="0.7"></path><path d="M149 455Q136 448 121 450" stroke-width="0.7"></path><path d="M266 300Q221 287 176 300" stroke-width="2.8"></path><path d="M176 300Q144 305 121 327" stroke-width="2.1"></path><path d="M121 327Q103 339 95 359" stroke-width="1.4"></path><path d="M95 359Q88 372 89 387" stroke-width="0.7"></path><path d="M95 359Q81 362 70 373" stroke-width="0.7"></path><path d="M121 327Q100 322 79 329" stroke-width="1.4"></path><path d="M79 329Q65 332 55 342" stroke-width="0.7"></path><path d="M79 329Q68 320 53 319" stroke-width="0.7"></path><path d="M176 300Q151 280 120 276" stroke-width="2.1"></path><path d="M120 276Q99 271 78 278" stroke-width="1.4"></path><path d="M78 278Q64 281 53 292" stroke-width="0.7"></path><path d="M78 278Q66 270 51 269" stroke-width="0.7"></path><path d="M120 276Q110 257 91 246" stroke-width="1.4"></path><path d="M91 246Q79 238 64 237" stroke-width="0.7"></path><path d="M91 246Q89 232 80 220" stroke-width="0.7"></path><path d="M283 271Q272 225 238 193" stroke-width="2.8"></path><path d="M238 193Q218 168 187 158" stroke-width="2.1"></path><path d="M187 158Q168 149 146 152" stroke-width="1.4"></path><path d="M146 152Q131 152 119 161" stroke-width="0.7"></path><path d="M146 152Q136 141 122 138" stroke-width="0.7"></path><path d="M187 158Q181 137 165 123" stroke-width="1.4"></path><path d="M165 123Q155 112 140 109" stroke-width="0.7"></path><path d="M165 123Q166 109 160 95" stroke-width="0.7"></path><path d="M238 193Q243 161 230 132" stroke-width="2.1"></path><path d="M230 132Q224 111 208 97" stroke-width="1.4"></path><path d="M208 97Q198 86 184 82" stroke-width="0.7"></path><path d="M208 97Q209 82 203 69" stroke-width="0.7"></path><path d="M230 132Q242 114 242 92" stroke-width="1.4"></path><path d="M242 92Q243 77 237 64" stroke-width="0.7"></path><path d="M242 92Q254 84 259 70" stroke-width="0.7"></path><path d="M317 271Q351 238 362 193" stroke-width="2.8"></path><path d="M362 193Q373 163 366 132" stroke-width="2.1"></path><path d="M366 132Q364 110 351 93" stroke-width="1.4"></path><path d="M351 93Q343 80 330 74" stroke-width="0.7"></path><path d="M351 93Q356 79 352 65" stroke-width="0.7"></path><path d="M366 132Q381 116 385 94" stroke-width="1.4"></path><path d="M385 94Q390 80 386 66" stroke-width="0.7"></path><path d="M385 94Q399 89 407 76" stroke-width="0.7"></path><path d="M362 193Q392 181 411 156" stroke-width="2.1"></path><path d="M411 156Q426 140 430 119" stroke-width="1.4"></path><path d="M430 119Q434 104 430 90" stroke-width="0.7"></path><path d="M430 119Q443 113 451 100" stroke-width="0.7"></path><path d="M411 156Q432 157 451 145" stroke-width="1.4"></path><path d="M451 145Q465 140 473 127" stroke-width="0.7"></path><path d="M451 145Q464 152 479 150" stroke-width="0.7"></path><path d="M300 334 C 310 420, 280 500, 300 600" stroke-width="3"></path></svg>
-<div class="wrap met-grid" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 80px;align-items:center">
-<div style="display:flex;flex-direction:column;gap:20px">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div class="met-cab" style="display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:16px 48px;align-items:end">
+<div style="display:flex;flex-direction:column;gap:14px">
 <p style="margin:0;display:flex;align-items:center;gap:14px;color:#E4BE6A;font-weight:600;font-size:15px"><span aria-hidden="true" style="width:40px;height:1px;background:#E4BE6A"></span>Mi método</p>
-<h2 style="font-size:clamp(34px,3.6vw,48px);line-height:1.08">HipnoVision Estratégica Integrativa</h2>
-<p style="margin:0;color:#C8D0EA">Un enfoque que integra tres áreas de exploración y trabajo personal.</p>
-<div role="tablist" aria-label="Pilares del método" style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+<h2 style="font-size:clamp(32px,3vw,44px);line-height:1.1">HipnoVision Estratégica Integrativa</h2>
+</div>
+<p style="margin:0 0 4px;color:#C8D0EA;max-width:22em">Un enfoque que integra tres áreas de exploración y trabajo personal.</p>
+</div>
+<div class="met-grid" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 32px;align-items:stretch">
+<div role="tablist" aria-label="Pilares del método" style="display:flex;flex-direction:column;gap:12px">
 
-<button type="button" role="tab" class="tab" data-i="0" aria-selected="true" style="display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:16px;border:1px solid #E4BE6A;background:rgba(228,190,106,.12);color:#FFFFFF;transition:background .3s,border-color .3s">
+<button type="button" role="tab" class="tab" data-i="0" aria-selected="true" style="flex:1 1 0;min-height:72px;display:flex;align-items:center;gap:18px;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 22px;border-radius:18px;border:1px solid #E4BE6A;background:rgba(228,190,106,.12);color:#FFFFFF;transition:background .3s,border-color .3s">
 <span aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:50%;border:1px solid #E4BE6A;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.6" stroke-linecap="round"><path d="M3 16c3 0 3-6 6-6s3 12 6 12 3-12 6-12 3 6 6 6h2"></path></svg></span>
 <span style="display:flex;flex-direction:column;line-height:1.25"><span style="font-size:13px;color:#E4BE6A;font-weight:600">Pilar 1</span><span style="font-family:'DM Serif Display',serif;font-size:21px">Principios de la teoría polivagal</span></span>
 </button>
 
-<button type="button" role="tab" class="tab" data-i="1" aria-selected="false" style="display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:16px;border:1px solid rgba(228,190,106,.25);background:transparent;color:#FFFFFF;transition:background .3s,border-color .3s">
+<button type="button" role="tab" class="tab" data-i="1" aria-selected="false" style="flex:1 1 0;min-height:72px;display:flex;align-items:center;gap:18px;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 22px;border-radius:18px;border:1px solid rgba(228,190,106,.25);background:transparent;color:#FFFFFF;transition:background .3s,border-color .3s">
 <span aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:50%;border:1px solid #E4BE6A;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.6" stroke-linecap="round"><path d="M12 19l-3 3a4 4 0 0 1-6-6l3-3M20 13l3-3a4 4 0 0 1 6 6l-3 3M13 13l-2-2M19 19l2 2M16 6V3M16 29v-3"></path></svg></span>
 <span style="display:flex;flex-direction:column;line-height:1.25"><span style="font-size:13px;color:#E4BE6A;font-weight:600">Pilar 2</span><span style="font-family:'DM Serif Display',serif;font-size:21px">Transformación de creencias limitantes</span></span>
 </button>
 
-<button type="button" role="tab" class="tab" data-i="2" aria-selected="false" style="display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 18px;border-radius:16px;border:1px solid rgba(228,190,106,.25);background:transparent;color:#FFFFFF;transition:background .3s,border-color .3s">
+<button type="button" role="tab" class="tab" data-i="2" aria-selected="false" style="flex:1 1 0;min-height:72px;display:flex;align-items:center;gap:18px;width:100%;text-align:left;font:inherit;cursor:pointer;padding:14px 22px;border-radius:18px;border:1px solid rgba(228,190,106,.25);background:transparent;color:#FFFFFF;transition:background .3s,border-color .3s">
 <span aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:50%;border:1px solid #E4BE6A;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.6" stroke-linecap="round"><path d="M16 16m-2 0a2 2 0 1 0 4 0a4 4 0 1 0 -8 0a6 6 0 1 0 12 0a8 8 0 1 0 -16 0a10 10 0 1 0 20 0"></path></svg></span>
 <span style="display:flex;flex-direction:column;line-height:1.25"><span style="font-size:13px;color:#E4BE6A;font-weight:600">Pilar 3</span><span style="font-family:'DM Serif Display',serif;font-size:21px">Hipnoterapia estratégica</span></span>
 </button>
 
 </div>
-</div>
-<div class="paneles" style="position:relative;display:grid;border:1px solid rgba(228,190,106,.3);border-radius:24px;background:rgba(8,17,49,.55);padding:40px 48px;box-sizing:border-box">
+<div class="paneles" style="position:relative;display:grid;align-content:center;border:1px solid rgba(228,190,106,.3);border-radius:18px;background:rgba(8,17,49,.55);padding:32px 40px;box-sizing:border-box">
 
-<div role="tabpanel" class="panel" data-i="0" aria-hidden="false" style="grid-area:1/1;display:flex;flex-direction:column;gap:16px;visibility:visible;opacity:1;transition:opacity .45s">
+<div role="tabpanel" class="panel" data-i="0" aria-hidden="false" style="grid-area:1/1;align-self:center;display:flex;flex-direction:column;gap:14px;visibility:visible;opacity:1;transition:opacity .45s">
 <div style="display:flex;align-items:center;gap:18px">
-<span aria-hidden="true" style="flex:none;width:60px;height:60px;border-radius:50%;border:1px solid #E4BE6A;background:rgba(228,190,106,.08);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.4" stroke-linecap="round"><path d="M3 16c3 0 3-6 6-6s3 12 6 12 3-12 6-12 3 6 6 6h2"></path></svg></span>
-<h3 style="font-size:clamp(26px,2.4vw,32px);line-height:1.12;color:#FFFFFF">Principios de la teoría polivagal</h3>
+<span aria-hidden="true" style="flex:none;width:54px;height:54px;border-radius:50%;border:1px solid #E4BE6A;background:rgba(228,190,106,.08);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.4" stroke-linecap="round"><path d="M3 16c3 0 3-6 6-6s3 12 6 12 3-12 6-12 3 6 6 6h2"></path></svg></span>
+<h3 style="font-size:clamp(24px,2.2vw,30px);line-height:1.15;color:#FFFFFF">Principios de la teoría polivagal</h3>
 </div>
-<p style="margin:0;color:#C8D0EA;font-size:17.5px">Comprender cómo los estados del sistema nervioso autónomo pueden influir en nuestras emociones, pensamientos, sensaciones y comportamientos.</p>
-<p style="margin:0;color:#C8D0EA;font-size:17.5px">Aprender a reconocer las respuestas de seguridad, movilización y desconexión, y desarrollar recursos de regulación emocional.</p>
+<p style="margin:0;color:#C8D0EA;font-size:16.5px;line-height:1.65">Comprender cómo los estados del sistema nervioso autónomo pueden influir en nuestras emociones, pensamientos, sensaciones y comportamientos.</p>
+<p style="margin:0;color:#C8D0EA;font-size:16.5px;line-height:1.65">Aprender a reconocer las respuestas de seguridad, movilización y desconexión, y desarrollar recursos de regulación emocional.</p>
 
 </div>
 
-<div role="tabpanel" class="panel" data-i="1" aria-hidden="true" style="grid-area:1/1;display:flex;flex-direction:column;gap:16px;visibility:hidden;opacity:0;transition:opacity .45s">
+<div role="tabpanel" class="panel" data-i="1" aria-hidden="true" style="grid-area:1/1;align-self:center;display:flex;flex-direction:column;gap:14px;visibility:hidden;opacity:0;transition:opacity .45s">
 <div style="display:flex;align-items:center;gap:18px">
-<span aria-hidden="true" style="flex:none;width:60px;height:60px;border-radius:50%;border:1px solid #E4BE6A;background:rgba(228,190,106,.08);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.4" stroke-linecap="round"><path d="M12 19l-3 3a4 4 0 0 1-6-6l3-3M20 13l3-3a4 4 0 0 1 6 6l-3 3M13 13l-2-2M19 19l2 2M16 6V3M16 29v-3"></path></svg></span>
-<h3 style="font-size:clamp(26px,2.4vw,32px);line-height:1.12;color:#FFFFFF">Transformación de creencias limitantes</h3>
+<span aria-hidden="true" style="flex:none;width:54px;height:54px;border-radius:50%;border:1px solid #E4BE6A;background:rgba(228,190,106,.08);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.4" stroke-linecap="round"><path d="M12 19l-3 3a4 4 0 0 1-6-6l3-3M20 13l3-3a4 4 0 0 1 6 6l-3 3M13 13l-2-2M19 19l2 2M16 6V3M16 29v-3"></path></svg></span>
+<h3 style="font-size:clamp(24px,2.2vw,30px);line-height:1.15;color:#FFFFFF">Transformación de creencias limitantes</h3>
 </div>
-<p style="margin:0;color:#C8D0EA;font-size:17.5px">Explorar aquellas creencias que hemos construido a partir de nuestras experiencias y que pueden condicionar nuestra identidad y nuestras decisiones.</p>
+<p style="margin:0;color:#C8D0EA;font-size:16.5px;line-height:1.65">Explorar aquellas creencias que hemos construido a partir de nuestras experiencias y que pueden condicionar nuestra identidad y nuestras decisiones.</p>
 
 
-<div style="display:flex;flex-direction:column;gap:10px">
-<p style="margin:0;color:#E4BE6A;font-weight:600;font-size:15px">Trabajamos preguntas como:</p>
-<ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:8px 24px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;color:#E4BE6A;font-weight:600;font-size:14px">Trabajamos preguntas como:</p>
+<ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:6px 24px">
 
-<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:18px;color:#F5DFA8;padding-left:14px;border-left:1px solid rgba(228,190,106,.5)">¿Qué me estoy diciendo?</li>
+<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:16.5px;line-height:1.35;color:#F5DFA8;padding:3px 0 3px 12px;border-left:1px solid rgba(228,190,106,.5)">¿Qué me estoy diciendo?</li>
 
-<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:18px;color:#F5DFA8;padding-left:14px;border-left:1px solid rgba(228,190,106,.5)">¿Qué significado le estoy dando a lo que ocurre?</li>
+<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:16.5px;line-height:1.35;color:#F5DFA8;padding:3px 0 3px 12px;border-left:1px solid rgba(228,190,106,.5)">¿Qué significado le estoy dando a lo que ocurre?</li>
 
-<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:18px;color:#F5DFA8;padding-left:14px;border-left:1px solid rgba(228,190,106,.5)">¿Qué estoy intentando proteger?</li>
+<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:16.5px;line-height:1.35;color:#F5DFA8;padding:3px 0 3px 12px;border-left:1px solid rgba(228,190,106,.5)">¿Qué estoy intentando proteger?</li>
 
-<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:18px;color:#F5DFA8;padding-left:14px;border-left:1px solid rgba(228,190,106,.5)">¿Desde qué versión de mí estoy actuando?</li>
+<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:16.5px;line-height:1.35;color:#F5DFA8;padding:3px 0 3px 12px;border-left:1px solid rgba(228,190,106,.5)">¿Desde qué versión de mí estoy actuando?</li>
 
-<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:18px;color:#F5DFA8;padding-left:14px;border-left:1px solid rgba(228,190,106,.5)">¿Qué nuevas posibilidades puedo desarrollar?</li>
+<li style="font-family:'DM Serif Display',serif;font-style:italic;font-size:16.5px;line-height:1.35;color:#F5DFA8;padding:3px 0 3px 12px;border-left:1px solid rgba(228,190,106,.5)">¿Qué nuevas posibilidades puedo desarrollar?</li>
 
 </ul>
 </div>
 
 </div>
 
-<div role="tabpanel" class="panel" data-i="2" aria-hidden="true" style="grid-area:1/1;display:flex;flex-direction:column;gap:16px;visibility:hidden;opacity:0;transition:opacity .45s">
+<div role="tabpanel" class="panel" data-i="2" aria-hidden="true" style="grid-area:1/1;align-self:center;display:flex;flex-direction:column;gap:14px;visibility:hidden;opacity:0;transition:opacity .45s">
 <div style="display:flex;align-items:center;gap:18px">
-<span aria-hidden="true" style="flex:none;width:60px;height:60px;border-radius:50%;border:1px solid #E4BE6A;background:rgba(228,190,106,.08);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.4" stroke-linecap="round"><path d="M16 16m-2 0a2 2 0 1 0 4 0a4 4 0 1 0 -8 0a6 6 0 1 0 12 0a8 8 0 1 0 -16 0a10 10 0 1 0 20 0"></path></svg></span>
-<h3 style="font-size:clamp(26px,2.4vw,32px);line-height:1.12;color:#FFFFFF">Hipnoterapia estratégica</h3>
+<span aria-hidden="true" style="flex:none;width:54px;height:54px;border-radius:50%;border:1px solid #E4BE6A;background:rgba(228,190,106,.08);display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#E4BE6A" stroke-width="1.4" stroke-linecap="round"><path d="M16 16m-2 0a2 2 0 1 0 4 0a4 4 0 1 0 -8 0a6 6 0 1 0 12 0a8 8 0 1 0 -16 0a10 10 0 1 0 20 0"></path></svg></span>
+<h3 style="font-size:clamp(24px,2.2vw,30px);line-height:1.15;color:#FFFFFF">Hipnoterapia estratégica</h3>
 </div>
-<p style="margin:0;color:#C8D0EA;font-size:17.5px">Utilizar técnicas de hipnosis como herramienta de exploración de experiencias internas, imaginación, atención y desarrollo de recursos personales.</p>
-<p style="margin:0;color:#C8D0EA;font-size:17.5px">El trabajo puede incluir sugestiones, visualizaciones y ejercicios adaptados a los objetivos de cada sesión.</p>
+<p style="margin:0;color:#C8D0EA;font-size:16.5px;line-height:1.65">Utilizar técnicas de hipnosis como herramienta de exploración de experiencias internas, imaginación, atención y desarrollo de recursos personales.</p>
+<p style="margin:0;color:#C8D0EA;font-size:16.5px;line-height:1.65">El trabajo puede incluir sugestiones, visualizaciones y ejercicios adaptados a los objetivos de cada sesión.</p>
 
 </div>
 
+</div>
 </div>
 </div>
 </section>
@@ -271,7 +279,7 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 <section class="sec" id="espacio" style="padding:120px 0;background:#081131;overflow:hidden">
 <div class="wrap esp-grid" style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px 64px;align-items:center">
 <div style="display:flex;flex-direction:column;gap:22px">
-<h2 style="font-size:clamp(38px,4vw,54px);line-height:1.08">Un espacio seguro para ti</h2>
+<h2 style="font-size:clamp(32px,3vw,44px);line-height:1.1">Un espacio seguro para ti</h2>
 <p style="margin:0;color:#C8D0EA">Así es el ambiente de las sesiones: un acompañamiento individual, tranquilo y sin prisas, en Córdoba.</p>
 <div style="display:flex;gap:12px">
 <button type="button" class="flecha" aria-label="Foto anterior" id="prev" style="width:56px;height:56px;border-radius:50%;border:1px solid #E4BE6A;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E4BE6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></button>
@@ -291,7 +299,7 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 
 </div>
 </div>
-<div style="overflow:hidden;margin-right:-40px;padding:4px 0">
+<div style="overflow:hidden;margin-right:calc(-1 * ((100vw - min(100vw, 1240px)) / 2 + 40px));padding:4px 0">
 <div class="pista" id="pista" style="display:flex;gap:24px;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform:translateX(0)">
 <figure class="slide" style="margin:0;flex:0 0 min(340px,78vw);display:flex;flex-direction:column;gap:16px">
 <div style="border-radius:22px;overflow:hidden;border:1px solid rgba(228,190,106,.35)"><img class="foto" src="img/s1.jpg" alt="Persona relajada tumbada en un sofá durante una sesión" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#13286E"></div>
@@ -323,7 +331,7 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 
 <div class="wrap" style="display:flex;flex-direction:column;gap:64px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 64px">
-<h2 style="font-size:clamp(38px,4vw,54px);line-height:1.08">¿Cómo es una sesión?</h2>
+<h2 style="font-size:clamp(32px,3vw,44px);line-height:1.1">¿Cómo es una sesión?</h2>
 <p style="margin:0;color:#C8D0EA;max-width:27em">Cada proceso es individual y se desarrolla respetando tus necesidades, decisiones y consentimiento.</p>
 </div>
 <ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:44px 32px;position:relative">
@@ -378,8 +386,7 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 <div style="position:absolute;left:50%;bottom:2%;transform:translateX(-50%);white-space:nowrap;display:flex;align-items:center;gap:12px;background:#081131;border:1px solid rgba(228,190,106,.5);border-radius:999px;padding:12px 22px 12px 14px;box-shadow:0 16px 32px -14px rgba(0,0,0,.7)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 40 40" fill="none" stroke="#E4BE6A" stroke-width="1.6"><circle cx="20" cy="20" r="18"></circle><path d="M6 20c4-6 9-9 14-9s10 3 14 9c-4 6-9 9-14 9S10 26 6 20z"></path><circle cx="20" cy="20" r="3.5" fill="#E4BE6A"></circle></svg><span style="font-family:'DM Serif Display',serif;font-size:19px;color:#FFFFFF">Hipnoterapeuta</span></div>
 </div>
 <div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px">
-<p style="margin:0;display:flex;align-items:center;gap:14px;color:#E4BE6A;font-weight:600;font-size:15px"><span aria-hidden="true" style="width:40px;height:1px;background:#E4BE6A"></span>Tu hipnoterapeuta</p>
-<h2 style="font-size:clamp(38px,4vw,54px);line-height:1.08">Lester N. Rodríguez Chevez</h2>
+<h2 style="font-size:clamp(32px,3vw,44px);line-height:1.1">Lester N. Rodríguez Chevez</h2>
 <p style="margin:0;color:#C8D0EA;max-width:34em">Soy el creador de HipnoVision Estratégica Integrativa, una propuesta de trabajo personal que nace del interés por comprender la relación entre nuestros estados emocionales, nuestras creencias y nuestros patrones de comportamiento.</p>
 <p style="margin:0;color:#C8D0EA;max-width:34em">Mi propósito es ofrecer un espacio de acompañamiento donde cada persona pueda explorar su mundo interior, comprender sus mecanismos de adaptación y descubrir nuevos recursos personales.</p>
 <p style="margin:0;font-family:'DM Serif Display',serif;font-style:italic;font-size:24px;line-height:1.45;color:#F5DFA8;max-width:28em">Creo que muchas veces no necesitamos luchar contra nosotros mismos, sino comprender qué hay detrás de nuestras respuestas.</p>
@@ -391,7 +398,7 @@ section.sec{padding-top:clamp(28px,6vh,96px)!important;padding-bottom:clamp(28px
 <svg class="marca" aria-hidden="true" viewBox="0 0 600 600" fill="none" stroke="#E4BE6A" style="position:absolute;pointer-events:none;width:520px;left:-180px;bottom:-200px"><g stroke-width="1"><line x1="201" y1="104" x2="101" y2="86"></line><line x1="201" y1="104" x2="274" y2="188"></line><line x1="201" y1="104" x2="89" y2="145"></line><line x1="385" y1="61" x2="327" y2="55"></line><line x1="385" y1="61" x2="428" y2="181"></line><line x1="385" y1="61" x2="378" y2="229"></line><line x1="320" y1="225" x2="343" y2="242"></line><line x1="320" y1="225" x2="378" y2="229"></line><line x1="320" y1="225" x2="274" y2="188"></line><line x1="52" y1="304" x2="41" y2="263"></line><line x1="52" y1="304" x2="121" y2="346"></line><line x1="52" y1="304" x2="157" y2="342"></line><line x1="41" y1="263" x2="121" y2="346"></line><line x1="41" y1="263" x2="89" y2="145"></line><line x1="59" y1="71" x2="101" y2="86"></line><line x1="59" y1="71" x2="53" y2="135"></line><line x1="59" y1="71" x2="89" y2="145"></line><line x1="258" y1="483" x2="314" y2="510"></line><line x1="258" y1="483" x2="193" y2="477"></line><line x1="258" y1="483" x2="371" y2="551"></line><line x1="89" y1="145" x2="53" y2="135"></line><line x1="89" y1="145" x2="101" y2="86"></line><line x1="371" y1="551" x2="314" y2="510"></line><line x1="371" y1="551" x2="465" y2="411"></line><line x1="343" y1="242" x2="378" y2="229"></line><line x1="343" y1="242" x2="401" y2="259"></line><line x1="567" y1="46" x2="569" y2="86"></line><line x1="567" y1="46" x2="501" y2="182"></line><line x1="567" y1="46" x2="385" y2="61"></line><line x1="501" y1="182" x2="428" y2="181"></line><line x1="501" y1="182" x2="569" y2="86"></line><line x1="501" y1="182" x2="401" y2="259"></line><line x1="101" y1="86" x2="53" y2="135"></line><line x1="193" y1="477" x2="314" y2="510"></line><line x1="193" y1="477" x2="196" y2="348"></line><line x1="121" y1="346" x2="157" y2="342"></line><line x1="121" y1="346" x2="196" y2="348"></line><line x1="378" y1="229" x2="401" y2="259"></line><line x1="327" y1="55" x2="201" y2="104"></line><line x1="327" y1="55" x2="274" y2="188"></line><line x1="401" y1="259" x2="428" y2="181"></line><line x1="196" y1="348" x2="157" y2="342"></line><line x1="274" y1="188" x2="343" y2="242"></line><line x1="465" y1="411" x2="401" y2="259"></line><line x1="465" y1="411" x2="314" y2="510"></line><line x1="428" y1="181" x2="378" y2="229"></line><line x1="569" y1="86" x2="428" y2="181"></line></g><circle cx="201" cy="104" r="3.5" fill="#E4BE6A"></circle><circle cx="385" cy="61" r="2.5" fill="#E4BE6A"></circle><circle cx="320" cy="225" r="3.5" fill="#E4BE6A"></circle><circle cx="52" cy="304" r="2.5" fill="#E4BE6A"></circle><circle cx="41" cy="263" r="3.5" fill="#E4BE6A"></circle><circle cx="59" cy="71" r="3.5" fill="#E4BE6A"></circle><circle cx="258" cy="483" r="2.5" fill="#E4BE6A"></circle><circle cx="89" cy="145" r="5" fill="#E4BE6A"></circle><circle cx="371" cy="551" r="2.5" fill="#E4BE6A"></circle><circle cx="343" cy="242" r="5" fill="#E4BE6A"></circle><circle cx="567" cy="46" r="5" fill="#E4BE6A"></circle><circle cx="501" cy="182" r="3.5" fill="#E4BE6A"></circle><circle cx="101" cy="86" r="3.5" fill="#E4BE6A"></circle><circle cx="193" cy="477" r="5" fill="#E4BE6A"></circle><circle cx="121" cy="346" r="3.5" fill="#E4BE6A"></circle><circle cx="378" cy="229" r="5" fill="#E4BE6A"></circle><circle cx="327" cy="55" r="3.5" fill="#E4BE6A"></circle><circle cx="53" cy="135" r="5" fill="#E4BE6A"></circle><circle cx="401" cy="259" r="3.5" fill="#E4BE6A"></circle><circle cx="196" cy="348" r="2.5" fill="#E4BE6A"></circle><circle cx="274" cy="188" r="2.5" fill="#E4BE6A"></circle><circle cx="465" cy="411" r="3.5" fill="#E4BE6A"></circle><circle cx="157" cy="342" r="3.5" fill="#E4BE6A"></circle><circle cx="314" cy="510" r="5" fill="#E4BE6A"></circle><circle cx="428" cy="181" r="5" fill="#E4BE6A"></circle><circle cx="569" cy="86" r="2.5" fill="#E4BE6A"></circle></svg>
 
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px 96px;align-items:flex-start">
-<h2 style="flex:1 1 300px;font-size:clamp(38px,4vw,54px);line-height:1.08">Preguntas frecuentes</h2>
+<h2 style="flex:1 1 300px;font-size:clamp(32px,3vw,44px);line-height:1.1">Preguntas frecuentes</h2>
 <div style="flex:2 1 560px;min-width:0;display:flex;flex-direction:column;border-bottom:1px solid rgba(228,190,106,.3)">
 
 <details style="border-top:1px solid rgba(228,190,106,.3);padding:24px 0">
